@@ -1,1 +1,2 @@
 - [Configuring](https://github.com/chrisallenlane/node-did/wiki/Configuring)
+- [Supported Platforms](https://github.com/chrisallenlane/node-did/wiki/Supported-Platforms)
