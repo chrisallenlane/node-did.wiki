@@ -1,1 +1,1 @@
-Welcome to the node-did wiki!
+- [Configuring](https://github.com/chrisallenlane/node-did/wiki/Configuring)
